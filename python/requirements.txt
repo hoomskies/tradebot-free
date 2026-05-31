@@ -1,0 +1,19 @@
+# Core data
+pandas>=2.1.0
+numpy>=1.26.0
+requests>=2.31.0
+yfinance>=0.2.36
+
+# NLP sentiment
+nltk>=3.8.1
+
+# Reddit sentiment (optional but recommended)
+praw>=7.7.0
+
+# Utilities
+schedule>=1.2.0
+pytz>=2024.1
+
+# ML (optional — used for future XGBoost signal layer)
+xgboost>=2.0.0
+scikit-learn>=1.4.0
